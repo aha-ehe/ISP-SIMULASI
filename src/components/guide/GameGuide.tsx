@@ -33,7 +33,7 @@ const CHAPTERS = [
           <li><strong>CPE (Client):</strong> The modem in the customer's house.</li>
         </ul>
         <div className="p-2 bg-gray-100 font-mono text-xs rounded border">
-          Internet -> Router -> OLT -> ODP -> Client
+          Internet -&gt; Router -&gt; OLT -&gt; ODP -&gt; Client
         </div>
       </div>
     )
@@ -66,7 +66,7 @@ const CHAPTERS = [
         <ul className="list-disc pl-5 space-y-1">
           <li><strong>Select:</strong> Click devices to inspect or configure.</li>
           <li><strong>Build Pole:</strong> Place poles/ODPs on the map.</li>
-          <li><strong>Lay Cable:</strong> Click source device -> Click target device.</li>
+          <li><strong>Lay Cable:</strong> Click source device -&gt; Click target device.</li>
           <li><strong>Add Client:</strong> Click a House tile to install a new customer.</li>
         </ul>
         <h3 className="font-bold text-lg">Dashboard</h3>
